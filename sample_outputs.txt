@@ -1,0 +1,4 @@
+Prompt: The future of renewable energy
+Detected Sentiment: Positive
+Generated:
+The future of renewable energy looks bright as innovations in solar and wind technology continue to grow...
